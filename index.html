@@ -1,198 +1,39 @@
 <!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111827">
-  <title>Quick Shopping | Everything, one place</title>
-  <meta name="description" content="Shop electronics, fashion, grocery, beauty and more at Quick Shopping.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap"
-    rel="stylesheet">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Quick Shopping — electronics, grocery, medicines, fashion and more in one place.">
+  <title>Quick Shopping | All in One Online Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
-
 <body>
-  <div class="announcement"><span>⚡</span> WEEKEND SPECIAL: Save up to 50% on selected products <a href="#deals">Shop
-      deals</a></div>
-  <header class="site-header">
-    <div class="header-main wrap">
-      <a class="brand" href="#" aria-label="Quick Shopping home"><span class="brand-mark">Q</span><span>quick<span
-            class="brand-light">shopping</span></span></a>
-      <button class="location-pill" id="locationBtn" type="button"><span>⌖</span><span><small>Deliver to</small><strong
-            id="deliveryLocation">Lucknow 226001</strong></span><b>⌄</b></button>
-      <form class="search" id="searchForm"><span>⌕</span><input id="searchInput" type="search"
-          placeholder="Search products, brands and more..." aria-label="Search products"><button
-          type="submit">Search</button></form>
-      <nav class="header-actions" aria-label="Account actions">
-        <button class="icon-action" id="accountBtn"><span>♙</span><small>Account</small></button>
-        <button class="icon-action" id="walletBtn"><span>▣</span><small>Wallet</small></button>
-        <button class="icon-action" id="wishlistBtn"><span>♡</span><small>Wishlist</small><i
-            id="wishCount">0</i></button>
-        <button class="icon-action cart-action" id="cartBtn"><span>🛒</span><small>Cart</small><i
-            id="cartCount">0</i></button>
-      </nav>
-      <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
-    </div>
-    <div class="nav-row">
-      <div class="wrap nav-inner">
-        <button class="all-categories" id="allCategories">☷ All Categories <span>⌄</span></button>
-        <nav class="main-nav" id="mainNav">
-          <a class="active" href="#">Home</a><a href="#deals">Today's Deals</a><a href="#products"
-            data-category="Electronics">Electronics</a><a href="#products" data-category="Fashion">Fashion</a><a
-            href="#products" data-category="Grocery">Grocery</a><a href="#products" data-category="Beauty">Beauty</a><a
-            href="#products" data-category="Home & Kitchen">Home & Kitchen</a><a href="#products"
-            data-category="Medicines">Medicines</a>
-        </nav>
-        <a class="help-link" href="#support">Need help? <b>24/7 Support ↗</b></a>
-      </div>
-    </div>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">▣</span><span><b>Quick <i>Shopping</i></b><small>All in One Online Store</small></span></a>
+    <button class="location" id="locationBtn" aria-label="Choose delivery location"><span>📍</span><span><small>Deliver to</small><b id="locationText">Lucknow, Uttar Pradesh</b></span><span>⌄</span></button>
+    <form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="Search products, brands and more…" aria-label="Search products"><button aria-label="Search">⌕</button></form>
+    <button class="wallet-chip" data-page="wallet"><span>▣</span><span><small>My Wallet</small><b id="walletBalance">₹1,250.00</b></span></button>
+    <button class="icon-btn" aria-label="Notifications">♧</button><button class="icon-btn" data-page="wishlist" aria-label="Wishlist">♡</button>
+    <button class="icon-btn cart-shortcut" data-page="cart" aria-label="Shopping cart">🛒<em id="cartCount">0</em></button>
+    <button class="user-chip" data-page="account">♙ <span>Hi, Guest</span>⌄</button>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
   </header>
-
-  <main>
-    <section class="hero wrap">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="eyebrow-dot"></span> THE SMARTER WAY TO SHOP</div>
-        <h1>Everything you need.<br><em>One quick</em> destination.</h1>
-        <p>Discover great products, everyday essentials and unbeatable deals — all in one place.</p>
-        <div class="hero-buttons"><a class="btn btn-primary" href="#products">Start shopping <span>→</span></a><a
-            class="btn btn-ghost" href="#categories">Explore categories</a></div>
-        <div class="hero-trust">
-          <div class="avatar-stack"><span>R</span><span>A</span><span>S</span><span>+</span></div>
-          <div><strong>Trusted by happy shoppers</strong><small>Great value. Great experience.</small></div>
-          <div class="hero-rating">★★★★★ <small>4.8/5</small></div>
-        </div>
-      </div>
-      <div class="hero-art">
-        <div class="hero-glow"></div>
-        <div class="hero-tag tag-top">✦ Top picks this week</div>
-        <div class="hero-product hero-laptop">
-          <div class="laptop-screen">QS<span>+</span></div>
-          <div class="laptop-base"></div>
-        </div>
-        <div class="hero-product hero-bag">
-          <div class="bag-handle"></div>
-          <div class="bag-face">Q<span>SHOP</span></div>
-        </div>
-        <div class="hero-product hero-headphones">
-          <div class="headband"></div>
-          <div class="ear ear-left"></div>
-          <div class="ear ear-right"></div>
-        </div>
-        <div class="hero-tag tag-bottom"><b>UP TO 50% OFF</b><small>On selected products</small></div>
-        <div class="floating-star">✳</div>
-        <div class="floating-spark">✦</div>
-      </div>
+  <nav class="nav" id="mainNav">
+    <a class="active" href="#home">⌂ <span>Home</span></a><a href="#categories">▦ <span>All Categories</span></a><a href="#products" data-filter="Electronics">▣ <span>Electronics</span></a><a href="#products" data-filter="Grocery">▤ <span>Grocery</span></a><a href="#products" data-filter="Medicines">✚ <span>Medicines</span></a><a href="#products" data-filter="Fashion">♧ <span>Fashion</span></a><a href="#products" data-filter="Home & Kitchen">⌂ <span>Home & Kitchen</span></a><a href="#products" data-filter="Beauty">♢ <span>Beauty</span></a><a href="#products" data-filter="Sports">⚽ <span>Sports</span></a><a href="#products" data-filter="Books & Stationery">▤ <span>Books & Stationery</span></a><a href="#deals">％ <span>Offers</span></a><a href="#support">☏ <span>Support</span></a>
+  </nav>
+  <main id="home">
+    <section class="hero-wrap">
+      <div class="hero"><div class="hero-copy"><p class="eyebrow">EVERYTHING YOU NEED</p><h1>All in One <span>Shopping Destination</span></h1><p>Electronics · Grocery · Medicines · Fashion · Home & More</p><div class="hero-perks"><span>🚚 Fast Delivery</span><span>♢ Secure Payment</span><span>↻ Easy Returns</span></div><a class="btn orange" href="#products">Shop Now <b>→</b></a></div><div class="hero-art"><div class="hero-circle"></div><div class="hero-emoji">💻 🎧 📱 🛍️ 🥦</div><div class="discount">UP TO <b>60%</b> OFF</div></div></div>
+      <aside class="quick-actions"><button data-page="tracking"><span>🚚</span><b>Track Your Order</b><small>Check delivery status</small><strong>›</strong></button><button data-page="wallet"><span>▣</span><b>My Wallet</b><small>Add money & pay</small><strong>›</strong></button><button data-page="coupons"><span>％</span><b>Coupons</b><small>Grab latest offers</small><strong>›</strong></button><button data-page="orders"><span>▢</span><b>My Orders</b><small>View order history</small><strong>›</strong></button></aside>
     </section>
-
-    <section class="benefits wrap">
-      <div class="benefit"><span class="benefit-icon">♧</span>
-        <div><strong>Fast delivery</strong><small>On eligible orders</small></div>
-      </div>
-      <div class="benefit"><span class="benefit-icon">↻</span>
-        <div><strong>Easy returns</strong><small>7-day return window*</small></div>
-      </div>
-      <div class="benefit"><span class="benefit-icon">▣</span>
-        <div><strong>Secure checkout</strong><small>Protected payments</small></div>
-      </div>
-      <div class="benefit"><span class="benefit-icon">☏</span>
-        <div><strong>Always here to help</strong><small>Friendly support</small></div>
-      </div>
-    </section>
-
-    <section class="section wrap" id="categories">
-      <div class="section-heading">
-        <div>
-          <div class="section-kicker">FIND YOUR FAVOURITES</div>
-          <h2>Shop by category</h2>
-          <p>Everything organised, just the way you like it.</p>
-        </div><a class="text-link" href="#products">View all categories ↗</a>
-      </div>
-      <div class="category-grid" id="categoryGrid"></div>
-    </section>
-
-    <section class="deal-banner wrap" id="deals">
-      <div>
-        <div class="section-kicker">THE DEALS YOU'VE BEEN WAITING FOR</div>
-        <h2>Big finds. <span>Little prices.</span></h2>
-        <p>Refresh your everyday with offers worth checking out.</p><a class="btn btn-primary" href="#products">Explore
-          mega deals →</a>
-      </div>
-      <div class="deal-sticker"><small>UP TO</small><strong>50<sup>%</sup></strong><small>OFF</small></div>
-      <div class="deal-orbit orbit-one"></div>
-      <div class="deal-orbit orbit-two"></div>
-    </section>
-
-    <section class="section wrap" id="products">
-      <div class="section-heading">
-        <div>
-          <div class="section-kicker">HANDPICKED FOR YOU</div>
-          <h2>Popular right now</h2>
-          <p>Customer favourites and fresh finds.</p>
-        </div><a class="text-link" href="#products" id="viewAll">View all products ↗</a>
-      </div>
-      <div class="product-toolbar">
-        <div class="filter-tabs" id="filterTabs"><button class="selected" data-filter="All">All products</button><button
-            data-filter="Electronics">Electronics</button><button data-filter="Fashion">Fashion</button><button
-            data-filter="Home & Kitchen">Home & Kitchen</button><button data-filter="Beauty">Beauty</button></div>
-        <select id="sortSelect" aria-label="Sort products">
-          <option value="featured">Sort: Featured</option>
-          <option value="low">Price: Low to high</option>
-          <option value="high">Price: High to low</option>
-        </select>
-      </div>
-      <div class="product-grid" id="productGrid"></div>
-    </section>
-
-    <section class="wallet-strip wrap">
-      <div class="wallet-symbol">▣</div>
-      <div>
-        <div class="section-kicker">QUICK SHOPPING WALLET</div>
-        <h2>More value in every purchase.</h2>
-        <p>Add money, track cashback and make checkout quicker with your wallet.</p>
-      </div><button class="btn btn-light" id="walletStripBtn">Explore wallet →</button>
-    </section>
-
-    <section class="section wrap" id="support">
-      <div class="support-card">
-        <div>
-          <div class="section-kicker">WE'RE HERE FOR YOU</div>
-          <h2>Need a hand with something?</h2>
-          <p>Get help with orders, payments, returns or anything else.</p>
-        </div><a class="btn btn-ghost" href="mailto:support@quickshopping.example">Contact support ↗</a>
-      </div>
-    </section>
+    <section class="section" id="categories"><div class="section-head"><div><span class="section-icon">▦</span><h2>Shop by Categories</h2></div><a href="#categories">View all categories →</a></div><div class="categories" id="categoryGrid"></div></section>
+    <section class="section deals-strip" id="deals"><div class="deal-pill">🏷 Big Savings Days</div><div>📣 Up to 60% OFF on selected products</div><div>🚚 Free delivery on eligible orders</div><div>↻ Easy returns</div><div>♢ Secure payments</div></section>
+    <section class="section product-section" id="products"><div class="section-head product-heading"><div><span class="section-icon">⚡</span><h2>Explore 45 Products</h2></div><div class="filters" id="filters"><button class="selected" data-filter="All">All</button><button data-filter="Electronics">Electronics</button><button data-filter="Grocery">Grocery</button><button data-filter="Medicines">Medicines</button><button data-filter="Fashion">Fashion</button><button data-filter="Beauty">Beauty</button><button data-filter="Home & Kitchen">Home & Kitchen</button><button data-filter="Books & Stationery">Books & Stationery</button><button data-filter="Sports">Sports</button><button data-filter="Toys & Baby Care">Toys & Baby Care</button></div></div><div class="product-layout"><div class="product-grid" id="productGrid"></div><aside class="mega-deal"><span class="tag">LIMITED TIME OFFER</span><h3>Mega Deals</h3><p>Big savings on popular picks</p><b class="mega-discount">UP TO 60% OFF</b><div class="mega-emoji">🎧 ⌚ 📱</div><a href="#products" class="btn orange">Explore deals →</a></aside></div></section>
+    <section class="benefits" id="support"><div><b>🚚 Fast Delivery</b><small>Get your order in 1–3 days</small></div><div><b>♢ Secure Payments</b><small>Safe and reliable checkout</small></div><div><b>↻ Easy Returns</b><small>Hassle-free return requests</small></div><div><b>▣ Shopping Wallet</b><small>Pay easily and view refunds</small></div><div><b>☏ Customer Support</b><small>We’re here to help</small></div></section>
   </main>
-
-  <footer class="footer">
-    <div class="wrap footer-top"><a class="brand" href="#"><span class="brand-mark">Q</span><span>quick<span
-            class="brand-light">shopping</span></span></a>
-      <p>Your everyday shopping, made simpler.</p>
-      <div class="footer-links"><a href="#categories">Categories</a><a href="#deals">Offers</a><a href="#support">Help &
-          support</a><a href="#" id="trackOrderLink">Track order</a></div>
-    </div>
-    <div class="wrap footer-bottom"><span>© <span id="year"></span> Quick Shopping. Demo storefront.</span><span>Secure
-        shopping · Simple returns · Helpful support</span></div>
-  </footer>
-
-  <div class="toast" id="toast" role="status"></div>
-  <div class="overlay" id="overlay"></div>
-  <aside class="drawer" id="drawer" aria-label="Shopping panel">
-    <div class="drawer-head">
-      <h3 id="drawerTitle">Your cart</h3><button id="closeDrawer" aria-label="Close">×</button>
-    </div>
-    <div class="drawer-content" id="drawerContent"></div>
-  </aside>
-  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-head">
-      <h3 id="modalTitle">Quick Shopping</h3><button id="closeModal" aria-label="Close">×</button>
-    </div>
-    <div id="modalContent"></div>
-  </div>
+  <footer><a class="brand" href="#home"><span class="brand-mark">▣</span><span><b>Quick <i>Shopping</i></b><small>All in One Online Store</small></span></a><div><a href="#support">About</a><a href="#support">Contact</a><a href="#support">Help</a><a href="#support">Privacy</a><a href="#support">Terms</a></div><small>© <span id="year"></span> Quick Shopping. Demo storefront.</small></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog id="appDialog"><form method="dialog"><button class="dialog-close" aria-label="Close">×</button></form><div id="dialogContent"></div></dialog>
   <script src="assets/app.js"></script>
-</body>
-
-</html>
+</body></html>
